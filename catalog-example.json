@@ -1,0 +1,2 @@
+{ "projects": [ { "name": "Starter", "category": "Android", "url": "https://example.com/starter.zip", "sha256": "PUT_FILE_SHA256_HERE" } ],
+  "icons": [ { "name": "Home", "category": "Navigation", "url": "https://example.com/home.svg", "sha256": "PUT_FILE_SHA256_HERE" } ] }

@@ -1,2 +1,2 @@
-# unstable-ai
-Unstable ai is the app where you make your apps without any kind of credits or tokens. Unstable ai support to make professional apps using ai here you can also edit ready made project by adding projects path.it support apk file to run easily try it.
+Open in Android Code Studio (JDK 17, Gradle 8.9, Android SDK 35) and build the debug variant.
+Use: Settings > choose provider, verify key, pick model. Home > New project (answer in Chat).
